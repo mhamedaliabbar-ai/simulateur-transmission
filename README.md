@@ -88,4 +88,4 @@ examples/     Exemples de fichiers produits par le programme
 
 ## Auteurs et licence
 
-Projet réalisé par **Benhissi Houssem**, **Mhamed Ali Abbar** et **Aziz Jmour**. Code sous [licence MIT](LICENSE).
+Projet réalisé par **Mhamed Ali Abbar**. Code sous [licence MIT](LICENSE).
