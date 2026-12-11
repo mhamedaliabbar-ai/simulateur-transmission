@@ -2,7 +2,7 @@
 
 Programme en **langage C** qui simule une chaîne complète de transmission numérique : un message texte ou un fichier JPG est converti en bits, protégé par un code détecteur ou correcteur d'erreurs, envoyé à travers un **canal bruité simulé**, puis contrôlé (et corrigé) à la réception. Des statistiques et un journal des simulations sont produits.
 
-Projet universitaire de groupe (module Réseaux de transmission de données et programmation C, cycle ingénieur en génie informatique, 2026-2027).
+Projet universitaire (module Réseaux de transmission de données et programmation C, cycle ingénieur en génie informatique, 2026-2027).
 
 ## Démo en ligne
 
