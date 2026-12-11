@@ -44,7 +44,7 @@ th{font-size:12px;color:var(--muted);position:sticky;top:0;background:var(--card
 <div class="row">
  <div class="field"><span class="lbl">Source</span>
   <select id="src"><option value="txt">Texte ASCII</option><option value="jpg">Fichier JPG (max 5 Mio)</option></select></div>
- <div class="field" id="boxTxt"><label for="txt">Message</label><textarea id="txt" maxlength="1023">isaac</textarea></div>
+ <div class="field" id="boxTxt"><label for="txt">Message</label><textarea id="txt" maxlength="1023" placeholder="Saisissez un message (ASCII, sans accents)"></textarea></div>
  <div class="field hide" id="boxJpg"><label for="jpg">Image JPG</label><input type="file" id="jpg" accept="image/jpeg"></div>
  <div class="field"><span class="lbl">Codage</span>
   <select id="cod"><option value="ham">Hamming(7,4) : corrige 1 bit par mot</option><option value="par">Parité paire (9,8) : détection seulement</option></select></div>
