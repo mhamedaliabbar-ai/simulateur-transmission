@@ -6,7 +6,7 @@ Projet universitaire de groupe (module Réseaux de transmission de données et p
 
 ## Démo en ligne
 
-👉 **[Ouvrir la démo](https://VOTRE-PSEUDO.github.io/simulateur-transmission/)**
+👉 **[Ouvrir la démo](https://mhamedaliabbar-ai.github.io/simulateur-transmission/)**
 
 Une **interface web** reprend les algorithmes du programme C (codage, canal bruité, décodage, statistiques). On choisit un texte ou une image JPG, un codage et un taux de bruit, puis on voit le résultat : bits inversés en rouge, octets récupérés, taux de réussite comparé à la théorie, et image reçue.
 
