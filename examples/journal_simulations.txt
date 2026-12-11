@@ -1,0 +1,32 @@
+
+=== Simulation 08/12/2026 22:46:02 ===
+Source=TEXTE; Codage=Hamming(7,4); Octets=7; Trames=14
+Bruit choisi=12.00%; Bits transmis=98; Bits inverses=9
+BER canal=9.1837%; Trames alterees=8; Signalees=8
+Corrections tentees=8; Reussies=7; Alterations non signalees=0
+Octets corrects=6/7; Taux reussite=85.71%
+Bits faux apres decodage=1; BER apres=1.7857%
+
+=== Simulation 08/12/2026 22:52:38 ===
+Source=TEXTE; Codage=Hamming(7,4); Octets=19; Trames=38
+Bruit choisi=20.00%; Bits transmis=266; Bits inverses=41
+BER canal=15.4135%; Trames alterees=26; Signalees=26
+Corrections tentees=26; Reussies=12; Alterations non signalees=0
+Octets corrects=6/19; Taux reussite=31.58%
+Bits faux apres decodage=27; BER apres=17.7632%
+
+=== Simulation 08/12/2026 22:58:40 ===
+Source=TEXTE; Codage=Hamming(7,4); Octets=5; Trames=10
+Bruit choisi=20.00%; Bits transmis=70; Bits inverses=15
+BER canal=21.4286%; Trames alterees=7; Signalees=7
+Corrections tentees=7; Reussies=3; Alterations non signalees=0
+Octets corrects=2/5; Taux reussite=40.00%
+Bits faux apres decodage=8; BER apres=20.0000%
+
+=== Simulation 09/12/2026 10:22:38 ===
+Source=TEXTE; Codage=Hamming(7,4); Octets=7; Trames=14
+Bruit choisi=10.00%; Bits transmis=98; Bits inverses=6
+BER canal=6.1224%; Trames alterees=6; Signalees=6
+Corrections tentees=6; Reussies=6; Alterations non signalees=0
+Octets corrects=7/7; Taux reussite=100.00%
+Bits faux apres decodage=0; BER apres=0.0000%

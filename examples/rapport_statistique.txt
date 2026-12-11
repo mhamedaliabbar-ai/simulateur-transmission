@@ -1,0 +1,28 @@
+
+========== RAPPORT STATISTIQUE ==========
+Source : TEXTE | Codage : HAMMING (7,4)
+Octets utiles : 5 | Trames : 10
+Bits codes transmis : 70
+Taux de bruit choisi : 20.00 %
+Bits inverses : 15 | BER canal : 21.4286 %
+Trames alterees : 7 | Signalees : 7
+Alterations non signalees : 0
+Corrections tentees : 7 | Reussies (simulation) : 3
+Octets recuperes : 2 / 5 (40.00 %)
+Bits encore errones apres decodage : 8 | BER : 20.0000 %
+=========================================
+Note : l'original est connu du simulateur, pas du vrai recepteur.
+
+========== RAPPORT STATISTIQUE ==========
+Source : TEXTE | Codage : HAMMING (7,4)
+Octets utiles : 7 | Trames : 14
+Bits codes transmis : 98
+Taux de bruit choisi : 10.00 %
+Bits inverses : 6 | BER canal : 6.1224 %
+Trames alterees : 6 | Signalees : 6
+Alterations non signalees : 0
+Corrections tentees : 6 | Reussies (simulation) : 6
+Octets recuperes : 7 / 7 (100.00 %)
+Bits encore errones apres decodage : 0 | BER : 0.0000 %
+=========================================
+Note : l'original est connu du simulateur, pas du vrai recepteur.
