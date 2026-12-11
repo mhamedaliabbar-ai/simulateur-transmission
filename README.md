@@ -6,11 +6,19 @@ Projet universitaire de groupe (module Réseaux de transmission de données et p
 
 ## Démo en ligne
 
-Une **interface web** reprend les algorithmes du programme C (codage, canal bruité, décodage, statistiques) : elle permet de les essayer directement dans le navigateur, avec un texte ou une image JPG, et de voir les bits inversés en rouge.
-
 👉 **[Ouvrir la démo](https://VOTRE-PSEUDO.github.io/simulateur-transmission/)**
 
-> L'interface est un port en JavaScript du programme C, pas le programme C lui-même. Le programme d'origine est dans `src/`.
+Une **interface web** reprend les algorithmes du programme C (codage, canal bruité, décodage, statistiques). On choisit un texte ou une image JPG, un codage et un taux de bruit, puis on voit le résultat : bits inversés en rouge, octets récupérés, taux de réussite comparé à la théorie, et image reçue.
+
+**Texte, Hamming(7,4), 12 % de bruit :** les caractères faux apparaissent en rouge, et le tableau montre chaque mot émis et reçu avec son syndrome.
+
+![Démo : texte](assets/demo-texte.png)
+
+**Image JPG, Hamming(7,4), 2 % de bruit :** quelques octets restés faux suffisent à abîmer l'image reçue.
+
+![Démo : image](assets/demo-image.png)
+
+> L'interface est un port en JavaScript du programme C, pas le programme C lui-même. Le programme d'origine est dans `src/`. Pour l'essayer en local : télécharger le dépôt et double-cliquer sur `index.html`.
 
 ## Fonctionnalités
 
@@ -47,20 +55,6 @@ Les étapes se lancent dans l'ordre du menu :
 
 Les fichiers `.txt` sont créés dans le dossier d'où le programme est lancé. Des exemples de résultats se trouvent dans `examples/`.
 
-## Captures d'écran
-
-**Menu principal :**
-
-![Menu](docs/images/menu.png)
-
-**Conversion en binaire et codage Hamming(7,4) du message « isaac » :**
-
-![Conversion et codage](docs/images/conversion-codage.png)
-
-**Exemple de correction, puis résultats octet par octet (20 % de bruit) :**
-
-![Correction Hamming](docs/images/correction-hamming.png)
-
 ## Résultats
 
 Un mot de Hamming(7,4) est décodé correctement s'il contient **au plus une erreur**. Avec une probabilité d'inversion `p` par bit, un mot est correct avec la probabilité `P = (1 − p)^7 + 7·p·(1 − p)^6`, et un octet (deux mots) avec `P²`. Les mesures sont proches de la théorie quand l'échantillon est grand :
@@ -86,11 +80,12 @@ Sur de petits textes, l'écart avec la théorie est normal (peu d'octets, tirage
 ## Structure du dépôt
 
 ```
+index.html    Interface web (démo)
 src/          Programme C (simulateur_transmission.c)
-docs/         Interface web (index.html) et captures d'écran
+assets/       Captures d'écran de l'interface
 examples/     Exemples de fichiers produits par le programme
 ```
 
-## Auteur et licence
+## Auteurs et licence
 
-Projet réalisé par **Mhamed Ali Abbar** . Code sous [licence MIT](LICENSE).
+Projet réalisé par **Benhissi Houssem**, **Mhamed Ali Abbar** et **Aziz Jmour**. Code sous [licence MIT](LICENSE).
